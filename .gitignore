@@ -1,0 +1,13 @@
+# never commit game data
+*.bin
+*.BIN
+*.cue
+*.iso
+*.Z
+*.PAK
+*.SET
+*_patched*
+files/
+gfx/
+dumps/
+__pycache__/
