@@ -1,4 +1,4 @@
-Note:This patch is 100% vibecoded
+⚠️ Note: This patch is 100% vibecoded ⚠️
 
 # Street Fighter Alpha 2 Gold - QOL improvements patch
 
