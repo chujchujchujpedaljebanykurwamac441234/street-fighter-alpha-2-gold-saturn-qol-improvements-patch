@@ -15,7 +15,7 @@ Current version: **v18**
 
 ### Button config (OPTION and pause menu)
 - BUTTON CONFIG has 12 action rows: LP, MP, HP, LK, MK, HK, PUNCH×2, KICK×2,
-  PUNCH×3, KICK×3, C.COMBO and TAUNT. (The original button config in this port was horrendous when players used any controlers other than the original ones. This change should make it much easier, as one does not have to remember what buttons from their xbox/playstation controlers/hitboxes match which saturn buttons)
+  PUNCH×3, KICK×3, C.COMBO and TAUNT. (The original button config in this port was horrendous when players used any controllers other than the original ones. This change should make it much easier, as one does not have to remember what buttons from their Xbox/PlayStation controllers/hitboxes match which Saturn buttons)
 - To assign a row, put the cursor on it and press any of X, Y, Z, A, B, C,
   **L or R**. If another row already uses that button, the two rows swap.
 - To clear a row, hold **RIGHT** for about 1 second. (This behavior is based on how contemporary fighters clear bindings)
@@ -25,15 +25,16 @@ Current version: **v18**
 
 ### ARCADE and VERSUS
 - There are no MODE (MANUAL/AUTO) or SPEED prompts. Players always use MANUAL,
-  and game speed comes from OPTION → SPEED. (no one is using auto mode anyways, and if you do, you should stop. Speed option has been moved to options menu, instead of character select, to prevent accidental selection of normal mode, which nobody uses anyway)
+  and game speed comes from OPTION → SPEED. (No one is using auto mode anyway, and if you do, you should stop. The speed prompt on character select was removed, so speed is now set only in the OPTION menu. This prevents accidental selection of normal mode, which nobody uses anyway)
 - In VERSUS, the VS / handicap screen is skipped (the default handicap is
   used), and the game goes straight from character select to stage select.
-  **Both players** can move the stage cursor and confirm. (No one is using handicap, so I removed it)
+  (No one is using handicap, so I removed it)
+  **Both players** can move the stage cursor and confirm.
 
 ### Character select
 - The colour is chosen by the **attack** assigned to the button you press, as
   on the arcade machine. L and R pick colours too when they hold attacks.
-  Buttons without an attack no longer confirm. (This change was made to make it easier to play for people used to playing alpha 2 on fightcade)
+  Buttons without an attack no longer confirm. (This change was made to make it easier to play for people used to playing Alpha 2 on Fightcade)
 
 ### OPTION
 - SPEED (formerly TURBO) has the values NORMAL, NORMAL+, NORMAL++, TURBO,
@@ -41,10 +42,10 @@ Current version: **v18**
   the arcade's turbo speed. (These other speeds are mostly left for laughs, but I changed their indicators from star icons to these names, so it is always clear which one you should use for regular play)
 - The S-COMBO entry is removed, and BUTTON CONFIG takes its place. (S-COMBO is an option that is useful only in auto-mode, which has been removed anyway. New placement of button config seems easier to spot to new players)
 - The names of TIME LIMIT, ROUNDS, DAMAGE and SPEED turn **red** when their
-  values differ from the factory default. (This change makes it easier to determine if none of the settings have been changed by accident)
+  values differ from the factory default. (This change makes it easier to see whether any setting was changed by accident)
 
 ### Other
-- The logo movie at boot is skipped. (There is another instance of capcom logo being displayed later, so it's not a big loss, and it saves time as this video could not be skipped)
+- The logo movie at boot is skipped. (There is another instance of the Capcom logo being displayed later, so it's not a big loss, and it saves time as this video could not be skipped)
 - Rolento's stage: the standing barrels read **B-2137** instead of B-2157.
   This is a small easter egg.
 
