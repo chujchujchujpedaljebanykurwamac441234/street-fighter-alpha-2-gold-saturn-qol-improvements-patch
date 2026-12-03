@@ -1,6 +1,6 @@
 ⚠️ Note: This patch is 100% vibecoded ⚠️
 
-# Street Fighter Alpha 2 Gold - QOL improvements patch
+# Street Fighter Zero 2' - QOL improvements patch
 
 A quality-of-life patch for **Street Fighter Zero 2' / Alpha 2 Gold** on the
 **Sega Saturn**, as found on **Street Fighter Collection (Japan), Disc 2**
