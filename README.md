@@ -1,8 +1,8 @@
 ⚠️ Note: This patch is 100% vibecoded ⚠️
 
-# Street Fighter Zero 2' - QOL improvements patch
+# Street Fighter Zero 2 Dash - QOL improvements patch
 
-A quality-of-life patch for **Street Fighter Zero 2' / Alpha 2 Gold** on the
+A quality-of-life patch for **Street Fighter Zero 2 Dash / Alpha 2 Gold** on the
 **Sega Saturn**, as found on **Street Fighter Collection (Japan), Disc 2**
 (T-1223G, V1.001). It makes button mapping fully flexible, including L and R,
 removes menu friction for long versus sessions, and adds an optional loading
